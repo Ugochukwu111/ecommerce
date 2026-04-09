@@ -84,6 +84,12 @@ button,
 textarea, 
 select {
   font: inherit; /* Inherit font styles from parent instead of browser defaults */
+  cursor: pointer; /* Makes buttons and clickable elements more intuitive */
+}
+
+button{
+  border: none;
+  background: none;
 }
 
 ul, 
@@ -114,12 +120,17 @@ a {
 .flex { display: flex; }
 .flex-col { flex-direction: column; }
 .flex-wrap { flex-wrap: wrap; }
+.flex-1{flex: 1;}
 
 /* Horizontal Alignment (Main Axis) */
 .jc-start { justify-content: flex-start; }
 .jc-end { justify-content: flex-end; }
 .jc-center { justify-content: center; }
 .jc-between { justify-content: space-between; } /* Great for "Order Total" row */
+
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 1rem; }
 
 /* Vertical Alignment (Cross Axis) */
 .ai-start { align-items: flex-start; }
